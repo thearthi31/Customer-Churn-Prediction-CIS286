@@ -1,0 +1,14 @@
+{
+  "dataset_rows": 7043,
+  "dataset_columns": 51,
+  "churned_customers": 1869,
+  "retained_customers": 5174,
+  "churn_rate_percent": 26.54,
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "test_accuracy": 0.8098,
+  "test_precision": 0.6019,
+  "test_recall": 0.8369,
+  "test_f1": 0.7002,
+  "test_roc_auc": 0.9002
+}
