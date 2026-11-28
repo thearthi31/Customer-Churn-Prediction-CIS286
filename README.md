@@ -33,7 +33,7 @@ Customer-Churn-Prediction-CIS286/
 
 ## How to Run
 ```bash
-git clone https://github.com/<your-username>/Customer-Churn-Prediction-CIS286.git
+git clone https://github.com/<thearthi31>/Customer-Churn-Prediction-CIS286.git
 cd Customer-Churn-Prediction-CIS286
 python -m venv venv && source venv/bin/activate    # Windows: venv\Scripts\activate
 pip install -r requirements.txt
