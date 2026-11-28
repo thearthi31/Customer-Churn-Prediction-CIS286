@@ -78,6 +78,8 @@ These are descriptive associations, not proof of cause.
 DAX measures are in `documentation/POWER_BI_GUIDE.md` and layout details in `powerbi/README.md`.
 
 <!-- Add a screenshot: ![Dashboard](screenshots/dashboard_overview.png) -->
+<img width="1163" height="802" alt="Screenshot 2026-11-28 120111" src="https://github.com/user-attachments/assets/7cb89dd6-cd2a-4a5f-8ded-83033bbb9cb6" />
+
 
 ## Tech Stack
 Python, pandas, scikit-learn, matplotlib, seaborn, SQLite/SQL, Power BI
